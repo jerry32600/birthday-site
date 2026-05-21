@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Eman 🎂</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Nunito',sans-serif;
+  background:linear-gradient(135deg,#ffd6ec,#ffb3d9,#ff85c2);
+  min-height:100vh;
+  overflow-x:hidden;
+  color:white;
+}
+
+/* HEADER */
+
+.header{
+  text-align:center;
+  padding:30px 20px;
+}
+
+.header h1{
+  font-family:'Pacifico',cursive;
+  font-size:4rem;
+  text-shadow:3px 3px 0 #c2185b;
+  animation:bounce 1s infinite alternate;
+}
+
+.subtitle{
+  margin-top:10px;
+  font-size:1.2rem;
+  font-weight:700;
+}
+
+@keyframes bounce{
+  from{transform:translateY(0);}
+  to{transform:translateY(-10px);}
+}
+
+/* NOTE CARD */
+
+.note-card{
+  width:90%;
+  max-width:700px;
+  margin:20px auto;
+  background:rgba(255,255,255,0.2);
+  backdrop-filter:blur(10px);
+  padding:30px;
+  border-radius:25px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.note-card h2{
+  margin-bottom:15px;
+  font-size:2rem;
+}
+
+.note-card p{
+  line-height:1.9;
+  font-size:1rem;
+}
+
+/* CHARACTERS */
+
+.characters{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  margin:40px 20px;
+}
+
+.character{
+  background:rgba(255,255,255,0.2);
+  padding:20px;
+  border-radius:20px;
+  width:220px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.character:hover{
+  transform:scale(1.05);
+}
+
+.character img{
+  width:100px;
+}
+
+/* CAKE */
+
+.cake-section{
+  text-align:center;
+  margin:50px 20px 120px;
+}
+
+.cake{
+  font-size:9rem;
+  animation:float 2s infinite alternate;
+}
+
+@keyframes float{
+  from{transform:translateY(0);}
+  to{transform:translateY(-15px);}
+}
+
+.cut-btn{
+  margin-top:20px;
+  padding:15px 40px;
+  border:none;
+  border-radius:50px;
+  background:#c2185b;
+  color:white;
+  font-size:1.2rem;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.cut-btn:hover{
+  transform:scale(1.08);
+}
+
+/* POPUP */
+
+.overlay{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.7);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  z-index:999;
+}
+
+.popup{
+  background:white;
+  color:#7b2d5e;
+  width:100%;
+  max-width:600px;
+  border-radius:25px;
+  padding:30px;
+  text-align:center;
+  animation:popup 0.5s ease;
+  max-height:90vh;
+  overflow-y:auto;
+}
+
+@keyframes popup{
+  from{
+    transform:scale(0);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+.popup h2{
+  color:#c2185b;
+  margin-bottom:15px;
+  font-family:'Pacifico',cursive;
+}
+
+.popup p{
+  line-height:2;
+  font-size:1rem;
+  text-align:left;
+}
+
+.close-btn{
+  margin-top:20px;
+  padding:12px 30px;
+  border:none;
+  border-radius:50px;
+  background:#ff4081;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* MUSIC BAR */
+
+.music-bar{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  background:#c2185b;
+  padding:12px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  z-index:1000;
+}
+
+.play-btn{
+  padding:10px 25px;
+  border:none;
+  border-radius:30px;
+  background:white;
+  color:#c2185b;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .header h1{
+    font-size:2.3rem;
+    line-height:1.4;
+  }
+
+  .subtitle{
+    font-size:0.95rem;
+  }
+
+  .note-card{
+    padding:22px 18px;
+  }
+
+  .note-card h2{
+    font-size:1.6rem;
+  }
+
+  .note-card p{
+    font-size:0.92rem;
+  }
+
+  .cake{
+    font-size:6rem;
+  }
+
+  .cut-btn{
+    width:90%;
+    max-width:300px;
+    font-size:1rem;
+  }
+
+  .popup{
+    padding:20px 15px;
+  }
+
+  .popup p{
+    font-size:0.92rem;
+    line-height:1.9;
+  }
+
+  .music-bar{
+    flex-direction:column;
+    gap:10px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<div class="header">
+  <h1>🎉 Happy Birthday Eman 🎂</h1>
+  <p class="subtitle">✨ 26 May — Your Special Day ✨</p>
+</div>
+
+<!-- NOTE -->
+
+<div class="note-card">
+
+  <h2>💖 A Little Note For Eman 💖</h2>
+
+  <p>
+    Today is all about you 🌸<br><br>
+
+    May your life always stay filled with happiness,
+    success, peace, beautiful memories,
+    and endless smiles ✨<br><br>
+
+    You are becoming a Doctor 🩺
+    and I know you will become an amazing one.
+  </p>
+
+</div>
+
+<!-- CHARACTERS -->
+
+<div class="characters">
+
+  <div class="character">
+    <h2>🐰</h2>
+    <h3>Fluffy Bunny</h3>
+    <p>As cute as Eman 💕</p>
+  </div>
+
+  <div class="character">
+    <h2>🐼</h2>
+    <h3>Party Panda</h3>
+    <p>Celebrating with you 🎉</p>
+  </div>
+
+</div>
+
+<!-- CAKE -->
+
+<div class="cake-section">
+
+  <div class="cake">🎂</div>
+
+  <button class="cut-btn" onclick="openPopup()">
+    🔪 Cut The Cake
+  </button>
+
+</div>
+
+<!-- POPUP -->
+
+<div class="overlay" id="overlay">
+
+  <div class="popup">
+
+    <h2>🎉 Happy Birthday Eman 🎉</h2>
+
+    <p>
+
+      Dear Eman 💖<br><br>
+
+      We spent <b>7 beautiful years together</b>,
+      and honestly those years became one of the
+      most precious parts of my life 🌸<br><br>
+
+      From random fights 😭,
+      late night talks 🌙,
+      mood swings 😂,
+      cute memories 🐰,
+      and all those little moments —
+      every memory still means a lot to me ✨<br><br>
+
+      No matter what happened between us,
+      I will always be thankful that life gave me someone like you 💕<br><br>
+
+      And now you are becoming a <b>Doctor</b> 🩺💖<br><br>
+
+      I am genuinely proud of you.
+      I know you will become an amazing doctor because
+      your heart is kind and caring 🌷<br><br>
+
+      I pray that Allah gives you:<br><br>
+
+      🌸 Happiness in every step<br>
+      🌸 Success in every exam<br>
+      🌸 A beautiful future<br>
+      🌸 Peace and good health<br>
+      🌸 Endless achievements<br>
+      🌸 And everything your heart wishes for ✨<br><br>
+
+      May your white coat bring pride,
+      respect, happiness, and success into your life forever 🩺🎓💖<br><br>
+
+      Also…
+      for every moment I hurt you,
+      upset you,
+      or failed to understand you properly —
+      I am truly sorry 💔<br><br>
+
+      If I could go back,
+      I would fight less and care more 😭💖<br><br>
+
+      But today is your day 🎂✨<br>
+      so smile more,
+      enjoy your cake,
+      take beautiful pictures 📸,
+      and stay happy always 🌸<br><br>
+
+      Because honestly…
+      the world became prettier the day you were born 💕✨<br><br>
+
+      — Happy Birthday Future Dr. Eman 🩺🎉
+
+    </p>
+
+    <button class="close-btn" onclick="closePopup()">
+      💖 Close
+    </button>
+
+  </div>
+
+</div>
+
+<!-- MUSIC -->
+
+<div class="music-bar">
+
+  <div>🎵 Happy Birthday Song 🎵</div>
+
+  <button class="play-btn" onclick="toggleMusic()" id="musicBtn">
+    ▶ Play
+  </button>
+
+</div>
+
+<!-- AUDIO -->
+
+<audio id="song" loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function openPopup(){
+  document.getElementById("overlay").style.display="flex";
+}
+
+function closePopup(){
+  document.getElementById("overlay").style.display="none";
+}
+
+const song=document.getElementById("song");
+const btn=document.getElementById("musicBtn");
+
+function toggleMusic(){
+
+  if(song.paused){
+    song.play();
+    btn.innerHTML="⏸ Pause";
+  }
+
+  else{
+    song.pause();
+    btn.innerHTML="▶ Play";
+  }
+
+}
+
+</script>
+
+</body>
+</html>
